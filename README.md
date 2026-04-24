@@ -198,6 +198,13 @@ Se o app não carregar dados:
 
 ---
 
-# 🎓 Autor(a)
+## 👩‍💻 Equipe do Projeto
+
+Este projeto foi desenvolvido por:
+
+- **Sarah Silva**  
+- **Andressa Maria**  
+- **Lia Costa**  
+- **Taís Barbosa**  
 
 Projeto acadêmico desenvolvido para a disciplina **Desenvolvimento Mobile I**
